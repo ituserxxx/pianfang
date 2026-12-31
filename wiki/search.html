@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="搜索全部评论与回复">
+<title>全站搜索 · 民间土方评论 Wiki</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="topbar"><div class="topbar-inner">
+<a class="brand" href="../index.html">民间土方<span class="dot">·</span>评论 Wiki</a>
+<nav class="nav"><a href="../index.html">首页</a>
+<a href="../wiki/answer.html">回答原文</a>
+<a href="../wiki/remedies.html">高频偏方</a>
+<a href="../wiki/topics.html">主题讨论</a>
+<a href="../wiki/top.html">高赞榜</a>
+<a href="../wiki/safety.html">安全提示</a>
+<a href="../wiki/search.html" class="active">全站搜索</a>
+<a href="../archive/all.html">时间归档</a></nav>
+<form class="top-search" action="../wiki/search.html" method="get">
+<input type="search" name="q" placeholder="搜索评论、作者…" aria-label="搜索评论">
+</form>
+</div></header>
+<main class="wrap">
+<div class="page-head"><h1>全站评论搜索</h1><p>输入关键词即时过滤全部评论正文、作者、属地及其回复；命中回复时自动展开并高亮。</p></div>
+<section class="section" id="s6">
+<div class="toolbar">
+<input id="q" type="search" placeholder="搜索评论正文、作者、地点或回复…（支持空格多关键词）" aria-label="搜索评论">
+<select id="cat" aria-label="主题筛选"><option value="">全部主题</option><option value="大蒜水与蒜疗法">大蒜水与蒜疗法</option><option value="咳嗽、感冒与呼吸道土方">咳嗽、感冒与呼吸道土方</option><option value="其他病症民间土方">其他病症民间土方</option><option value="医理解释、质疑与安全性讨论">医理解释、质疑与安全性讨论</option><option value="亲测反馈、感谢与互动">亲测反馈、感谢与互动</option><option value="其他讨论">其他讨论</option></select>
+<select id="sort" aria-label="排序方式">
+<option value="votes" selected>按点赞排序</option>
+<option value="time">按时间（新→旧）</option>
+<option value="time_asc">按时间（旧→新）</option>
+</select>
+<label class="toggle"><input type="checkbox" id="onlyReply"> 仅看有回复的评论</label>
+<button class="btn" id="expandAll">展开全部回复</button>
+<button class="btn" id="collapseAll">收起全部回复</button>
+</div>
+<p class="muted" id="resultInfo" style="margin:0 0 10px;font-size:13px"></p>
+<div id="list"></div>
+<div class="page-bar" id="pager"></div>
+</section>
+<footer class="footer">数据来源：<a href="https://www.zhihu.com/question/371634287/answer/2984104837" target="_blank" rel="noopener">知乎原回答</a> · 仅供内容整理与检索，不构成医疗建议</footer>
+</main>
+<script src="../assets/site.js"></script>
+<script src="../assets/search.js"></script>
+</body>
+</html>
